@@ -1,6 +1,6 @@
 Up to version 0.1r1, this library isn't provided as a static or dynamic library. It's completely contained on its header files, and so, installation only consists of telling your compiler where the `LJL` folder is.
 
-First of all, head to the Releases tab on the github page, download "ljl-01r1.rar", and extract it somewhere that's easy to access from anywhere.
+First of all, head to the Releases tab on the Github page, download "ljl-01r1.rar", and extract it somewhere that's easy to access from anywhere.
 ## Visual Studio
 ### Option 1
 1. Create an empty project
