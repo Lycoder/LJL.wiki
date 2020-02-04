@@ -5,8 +5,8 @@ First of all, download the repo, and extract the "LJL" folder to somewhere that'
 ### Option 1
 1. Create an empty project
 2. Go to Project -> (your project name) Properties
-3. In the General tab, click the C++ Language Standard drop-down list, and choose ISO C++17
-4. Go to the C/C++ tab -> General, and in Additional Include Directories, add the path where you extracted the LJL folder.
+3. In General, click the C++ Language Standard drop-down list, and choose ISO C++17
+4. Go to C/C++ -> General. In Additional Include Directories, add the path where you extracted the LJL folder.
 
 This is the best option.
 ### Option 2
