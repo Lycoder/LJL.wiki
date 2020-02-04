@@ -1,4 +1,4 @@
-Its the class template that contains your code. Its responsible of making your code executable, that includes appending epilogs, prologs, setting up the page, etc.
+`ljl::Function` is the class template that contains your code. Its responsible of making your code executable, that includes appending epilogs, prologs, setting up the page, etc.
 
 ## Building
 ```cpp
